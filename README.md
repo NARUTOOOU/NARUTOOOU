@@ -1,16 +1,28 @@
-## Hi there 👋
+<p align="center">
+  <img src="./assets/banner.svg" alt="NARUTOOOU - penetration testing, application security, and Android security" width="100%" />
+</p>
 
-<!--
-**NARUTOOOU/NARUTOOOU** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm NARUTOOOU
 
-Here are some ideas to get you started:
+Junior penetration tester focused on application security, security research, and Android security testing.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Focus
+
+- Application security: web, API, and mobile
+- Android security testing
+- Network and infrastructure security
+- Security labs and research notes
+
+## Selected work
+
+### [Enterprise Network Security Lab](https://github.com/NARUTOOOU/graduation-project)
+
+Academic team project documenting a two-site GNS3 network with Cisco Layer 2/3 switching, five VLANs per site, and FortiGate firewall pairs. The repository preserves the original topology, documentation, and presentation.
+
+## Toolbox
+
+Tools and platforms represented in my public work:
+
+`GNS3` · `Cisco IOS` · `FortiGate` · `VPCS` · `VMware`
+
+<!-- Add only tools backed by real work. Contact links can be added when approved. -->
