@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
+  <title id="title">NARUTOOOU</title>
+  <desc id="desc">A dark navy banner with emerald accents for a security portfolio focused on penetration testing, application security, and Android security.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070B10"/>
+      <stop offset="1" stop-color="#0B1220"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#10B981"/>
+      <stop offset="1" stop-color="#34D399"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1F2937" stroke-width="1" opacity="0.35"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <rect width="1280" height="320" fill="url(#grid)"/>
+
+  <g fill="none" stroke="url(#accent)" stroke-width="1.4" opacity="0.55">
+    <path d="M 850 86 L 966 54 L 1080 96 L 1164 62"/>
+    <path d="M 850 86 L 918 156 L 1042 142 L 1130 190"/>
+    <path d="M 966 54 L 918 156"/>
+    <path d="M 1080 96 L 1042 142"/>
+    <path d="M 1164 62 L 1130 190"/>
+    <path d="M 918 156 L 850 224"/>
+    <path d="M 1042 142 L 1002 232"/>
+    <path d="M 1130 190 L 1002 232"/>
+  </g>
+  <g fill="#0B1220" stroke="#34D399" stroke-width="1.6">
+    <circle cx="850" cy="86" r="5"/>
+    <circle cx="966" cy="54" r="5"/>
+    <circle cx="1080" cy="96" r="5"/>
+    <circle cx="1164" cy="62" r="5"/>
+    <circle cx="918" cy="156" r="5"/>
+    <circle cx="1042" cy="142" r="5"/>
+    <circle cx="1130" cy="190" r="5"/>
+    <circle cx="850" cy="224" r="5"/>
+    <circle cx="1002" cy="232" r="5"/>
+  </g>
+
+  <text x="72" y="64" fill="#34D399" font-family="JetBrains Mono, Consolas, monospace" font-size="12" letter-spacing="3">SECURITY PORTFOLIO</text>
+  <text x="70" y="145" fill="#F8FAFC" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="64" font-weight="700" letter-spacing="1">NARUTOOOU</text>
+  <text x="72" y="187" fill="#CBD5E1" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="19">Penetration Testing · Application Security · Android Security</text>
+  <line x1="72" y1="220" x2="212" y2="220" stroke="url(#accent)" stroke-width="3"/>
+  <text x="72" y="252" fill="#64748B" font-family="JetBrains Mono, Consolas, monospace" font-size="12">github.com/NARUTOOOU</text>
+</svg>
