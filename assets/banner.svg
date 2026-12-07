@@ -40,7 +40,7 @@
     <circle cx="1002" cy="232" r="5"/>
   </g>
 
-  <text x="72" y="78" fill="#34D399" font-family="JetBrains Mono, Consolas, monospace" font-size="12" letter-spacing="3">SECURITY PORTFOLIO</text>
+  <text x="72" y="64" fill="#34D399" font-family="JetBrains Mono, Consolas, monospace" font-size="12" letter-spacing="3">SECURITY PORTFOLIO</text>
   <text x="70" y="145" fill="#F8FAFC" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="64" font-weight="700" letter-spacing="1">NARUTOOOU</text>
   <text x="72" y="187" fill="#CBD5E1" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="19">Penetration Testing · Application Security · Android Security</text>
   <line x1="72" y1="220" x2="212" y2="220" stroke="url(#accent)" stroke-width="3"/>
